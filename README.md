@@ -8,15 +8,22 @@ The following images illustrate all device sizes, from extra small to extra larg
 
 Extra Small (Size < 576px) and Small (Size >= 576px):
 
-ecommerce-website-to-build
+<div>
+  <img src="https://nkb-backend-media-static-tenxiitian.s3.ap-south-1.amazonaws.com/tenxiitian_prod/programs/Tech+Programs/frontend-content/ccbp/coding-practice-questions/responsive-website/ecommerce-nav-and-banner-xs-v1.gif" alt="ecommerce-nav-and-banner-xs-v1">
+</div>
 
 Medium (Size >= 768px):
 
-ecommerce-website-to-build
+<div>
+  <img src="https://nkb-backend-media-static-tenxiitian.s3.ap-south-1.amazonaws.com/tenxiitian_prod/programs/Tech+Programs/frontend-content/ccbp/coding-practice-questions/responsive-website/ecommerce-nav-and-banner-md-v1.gif" alt="ecommerce-nav-and-banner-md-v1">
+</div>
 
 Large (Size >= 992px) and Extra Large (Size >= 1200px):
 
-ecommerce-website-to-build
+<div>
+  <img src="https://nkb-backend-media-static-tenxiitian.s3.ap-south-1.amazonaws.com/tenxiitian_prod/programs/Tech+Programs/frontend-content/ccbp/coding-practice-questions/responsive-website/ecommerce-nav-and-banner-lg-v1.gif" alt="ecommerce-nav-and-banner-lg-v1">
+</div>
+
 ### Note
 Try to achieve the design as close as possible.
 Fix the height of the Bootstrap Carousel to 100vh to occupy the Bootstrap Carousel only to the Viewport height.
